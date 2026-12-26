@@ -1,4 +1,4 @@
-# ShopCart: Proyecto Integrador de Luis Dick
+# ShopCart: Proyecto Integrador de Luis 
 
 **Proyecto Carrito de Compras 🛒**
 
